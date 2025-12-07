@@ -2,6 +2,8 @@ import cv2
 import mediapipe as mp
 import os
 
+import utils.transport
+import utils.session
 name = input("Enter your name: ").strip()
 
 save_dir = f"dataset/{name}"
